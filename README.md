@@ -20,7 +20,7 @@ The app code and data pipeline live in the private repo `RabieMan/tabumap-app`. 
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Landing page in the RabieMan Labs template: language switcher (Hebrew · Arabic · English, green), hero, promo video (YouTube `Ymk6WO-2OmI`, launch version; click-to-load), screenshots, feature cards |
+| `index.html` | Landing page in the RabieMan Labs template: language switcher (Hebrew · Arabic · English, green), hero, promo video (YouTube `Ymk6WO-2OmI`, launch version; click-to-load, poster `img/promo-poster.jpg` = the launch YouTube thumbnail `tabumap-app/store/promo/youtube-thumbnail.jpg`), screenshots, feature cards |
 | `privacy.html` | Privacy policy (he/ar/en, `?lang=he\|ar\|en` shows one): no sign-up, location used on the device only, external services listed (incl. the Street View link) |
 | `terms.html` | Terms of use (he/ar/en): not professional advice, boundaries are illustrative, data accuracy, liability |
 | `licenses.html` | Third-party notices: MapLibre GL, PMTiles, mapbox-gl-rtl-text, Survey of Israel data, OpenFreeMap/OSM, Esri |
