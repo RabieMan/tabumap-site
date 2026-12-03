@@ -8,7 +8,7 @@ Israel's open parcel layer. A private initiative by RabieMan Labs – not a gove
 
 The app code and data pipeline live in the private repo `RabieMan/tabumap-app`. This repo holds only what must be public.
 
-**Status:** in Google Play closed testing and submitted to App Review (Nov 2026) · coming soon to Google Play and the App Store
+**Status:** live on the App Store (Israel, since 3.12.2026) · Google Play production review pending · the landing page links to the App Store in each language (he/ar/en)
 
 - Home: https://rabieman.github.io/tabumap-site/
 - Privacy policy: https://rabieman.github.io/tabumap-site/privacy.html
