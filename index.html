@@ -27,7 +27,7 @@
 header{display:flex;align-items:center;gap:12px}header img{width:48px;height:48px}header b{font-size:24px}header b i{font-style:normal;color:var(--acc)}
 nav{margin-inline-start:auto;display:flex;gap:14px;font-size:14px;flex-wrap:wrap}a{color:#9ccbff}
 .hero{text-align:center;margin:40px 0 26px}.hero h1{font-size:clamp(26px,5vw,42px);margin:0 0 10px}.hero p{color:#c9d2dc;font-size:17px;max-width:720px;margin:0 auto}
-.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px}.stores a{display:inline-block;line-height:0}.stores img{height:48px;width:auto}.stores .gp{display:flex;flex-direction:column;align-items:center;gap:6px}.stores .gp img{filter:grayscale(1);opacity:.4;cursor:default}.stores .gp span{font-size:13px;color:var(--mut);line-height:1.2}.stores{justify-content:center;align-items:flex-start}
+.stores{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px}.stores a{display:inline-block;line-height:0}.stores img{height:48px;width:auto}.stores .gp{display:flex;flex-direction:column;align-items:center;gap:6px}.stores .gp img{filter:grayscale(1);opacity:.45;cursor:default}.stores .gp span{font-size:13px;color:var(--mut);line-height:1.2}.stores{justify-content:center;align-items:flex-start}
 .badge{display:inline-block;margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;color:var(--mut);font-size:14px}
 .shotsrc{margin:-6px auto 18px;text-align:center;font-size:11px;color:var(--mut,#8b96a3)}.shots{display:grid;grid-template-columns:repeat(4,minmax(0,220px));justify-content:center;gap:14px;padding:10px 0 18px}.shots img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line)}.shotsrc{margin:-8px auto 18px;text-align:center;font-size:11px;color:var(--mut)}@media(max-width:720px){.shots{grid-template-columns:repeat(2,1fr);gap:10px}}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:20px}
@@ -45,6 +45,8 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;color:v
 html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l="en"]),html[lang="ar"] [data-l]:not([data-l="ar"]){display:none!important}
 [data-l="en"]{text-align:left}[data-l="en"] .hero{text-align:center}
 [data-l="en"] .f.soon b::after{content:" · soon"}[data-l="ar"] .f.soon b::after{content:" · قريبًا"}
+.gp .bd{display:inline-block;line-height:0;border:1.5px solid rgba(255,255,255,.8);overflow:hidden;background:#000}.gp .bd.as{border-radius:9px}.gp .bd.gpl{border-radius:7px}.gp .bd img{display:block}
+.stores>a{display:inline-block;line-height:0;border:1.5px solid rgba(255,255,255,.85);border-radius:9px;overflow:hidden;background:#000}.stores>a img{display:block}
 </style>
 </head>
 <body><div class="wrap">
@@ -55,7 +57,7 @@ html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l
 <div class="hero">
 <h1>על איזו חלקה אתם עומדים?</h1>
  <p>איתור גוש וחלקה לפי מיקום GPS או לפי חיפוש, עם גבולות המגרשים על גבי המפה, ייעוד ותוכניות בנייה לכל חלקה, מדידת שטח בדונם ונ״צ רשת ישראל. בהמשך: מפענח נסחי טאבו בשפה פשוטה.</p>
- <div class="stores"><a href="https://apps.apple.com/il/app/id6839630358?l=he" target="_blank" rel="noopener"><img src="img/app-store-en-black.svg" alt="להורדה מ-App Store"></a><div class="gp" aria-disabled="true"><img src="img/google-play-en.svg" alt="בקרוב ב-Google Play"><span>בקרוב ב-<bdi dir="ltr">Google Play</bdi></span></div></div>
+ <div class="stores"><a href="https://apps.apple.com/il/app/id6839630358?l=he" target="_blank" rel="noopener"><img src="img/app-store-en-black.svg" alt="להורדה מ-App Store"></a><div class="gp" aria-disabled="true"><span class="bd gpl"><img src="img/google-play-en.svg" alt="בקרוב ב-Google Play"></span><span>בקרוב ב-<bdi dir="ltr">Google Play</bdi></span></div></div>
 </div>
 
 <div class="vid" data-yt="Ymk6WO-2OmI" style="background-image:url(img/promo-poster.jpg?v=2)" role="button" tabindex="0" aria-label="צפו בסרטון TabuMap"><button class="pl" aria-label="Play"></button><small>צפו בסרטון · 36 שניות · נטען מ-YouTube בלחיצה</small></div>
@@ -82,7 +84,7 @@ html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l
 <div class="hero">
 <h1>على أي قسيمة تقف؟</h1>
  <p>تحديد الحوض والقسيمة (غوش وحلقة) حسب موقع GPS أو بالبحث، مع حدود القسائم على الخريطة، والتخصيص ومخططات البناء لكل قسيمة، وقياس المساحة بالدونم وإحداثيات الشبكة الإسرائيلية. قريبًا: محلّل لسند الطابو بلغة بسيطة.</p>
- <div class="stores"><a href="https://apps.apple.com/il/app/id6839630358?l=ar" target="_blank" rel="noopener"><img src="img/app-store-en-black.svg" alt="حمّلوا من App Store"></a><div class="gp" aria-disabled="true"><img src="img/google-play-en.svg" alt="قريبًا على Google Play"><span>قريبًا على <bdi dir="ltr">Google Play</bdi></span></div></div>
+ <div class="stores"><a href="https://apps.apple.com/il/app/id6839630358?l=ar" target="_blank" rel="noopener"><img src="img/app-store-en-black.svg" alt="حمّلوا من App Store"></a><div class="gp" aria-disabled="true"><span class="bd gpl"><img src="img/google-play-en.svg" alt="قريبًا على Google Play"></span><span>قريبًا على <bdi dir="ltr">Google Play</bdi></span></div></div>
 </div>
 
 <div class="vid" data-yt="Ymk6WO-2OmI" style="background-image:url(img/promo-poster.jpg?v=2)" role="button" tabindex="0" aria-label="شاهد الفيديو – TabuMap"><button class="pl" aria-label="Play"></button><small>شاهد الفيديو · 36 ثانية · يُحمَّل من YouTube عند الضغط</small></div>
@@ -107,7 +109,7 @@ html[lang="he"] [data-l]:not([data-l="he"]),html[lang="en"] [data-l]:not([data-l
 <div class="hero">
 <h1>Which parcel are you standing on?</h1>
  <p>Find the land block (gush) and parcel (helka) by GPS or by search, with parcel boundaries on the map, land use and building plans for every parcel, area measurement in dunams and Israeli Grid coordinates. Coming next: a plain-language Tabu extract analyzer.</p>
- <div class="stores"><a href="https://apps.apple.com/il/app/id6839630358?l=en" target="_blank" rel="noopener"><img src="img/app-store-en-black.svg" alt="Download on the App Store"></a><div class="gp" aria-disabled="true"><img src="img/google-play-en.svg" alt="Coming soon on Google Play"><span>Coming soon on Google Play</span></div></div>
+ <div class="stores"><a href="https://apps.apple.com/il/app/id6839630358?l=en" target="_blank" rel="noopener"><img src="img/app-store-en-black.svg" alt="Download on the App Store"></a><div class="gp" aria-disabled="true"><span class="bd gpl"><img src="img/google-play-en.svg" alt="Coming soon on Google Play"></span><span>Coming soon on Google Play</span></div></div>
 </div>
 
 <div class="vid" data-yt="Ymk6WO-2OmI" style="background-image:url(img/promo-poster.jpg?v=2)" role="button" tabindex="0" aria-label="Watch the video – TabuMap"><button class="pl" aria-label="Play"></button><small>Watch the video · 36 seconds · loads from YouTube on click</small></div>
