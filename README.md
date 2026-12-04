@@ -14,7 +14,7 @@ The app code and data pipeline live in the private repo `RabieMan/tabumap-app`. 
 - Privacy policy: https://rabieman.github.io/tabumap-site/privacy.html
 - Terms of use: https://rabieman.github.io/tabumap-site/terms.html
 - Third-party notices: https://rabieman.github.io/tabumap-site/licenses.html
-- Studio home page: https://rabieman.github.io/ (TabuMap card, tagged "in development")
+- Studio home page: https://rabiemanlabs.com/ (TabuMap card, tagged "in development")
 
 ## Contents (`main`)
 
@@ -42,6 +42,6 @@ The app code is **not** published here: it ships only inside the Android app. A 
 
 ## Contact
 
-rabieman.labs+tabumap@gmail.com
+tabumap@rabiemanlabs.com
 
 - Language switcher (עברית · العربية · English) at the top, in the app's colour, like the studio home page: one language at a time, remembered with the same `rl_lang` key as rabieman.github.io; `?lang=he|ar|en` or `#ar` / `#en` open a language directly, and the footer's legal links carry the chosen language.
