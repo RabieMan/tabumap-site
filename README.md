@@ -8,7 +8,7 @@ Israel's open parcel layer. A private initiative by RabieMan Labs – not a gove
 
 The app code and data pipeline live in the private repo `RabieMan/tabumap-app`. This repo holds only what must be public.
 
-**Status:** TabuMap 1.1.0 is public on the App Store and Google Play (Israel only) – launched 4.12.2026; both store badges on the landing page are live, with per-language links (App Store `?l=he/ar/en`, Google Play `&hl=iw/ar/en`)
+**Status:** TabuMap 1.2.0 is public on the App Store and Google Play (Israel only, launched 4.12.2026; 1.2.0 moved the app to `tabumap.rabiemanlabs.com`, this repo serves 1.1.x until the bridge closes); both store badges on the landing page are live, with per-language links (App Store `?l=he/ar/en`, Google Play `&hl=iw/ar/en`)
 
 - Home: https://rabieman.github.io/tabumap-site/
 - Privacy policy: https://rabieman.github.io/tabumap-site/privacy.html
@@ -21,7 +21,7 @@ The app code and data pipeline live in the private repo `RabieMan/tabumap-app`. 
 | File | What it is |
 | --- | --- |
 | `index.html` | Landing page in the RabieMan Labs template: language switcher (Hebrew · Arabic · English, green), hero, promo video (YouTube `Ymk6WO-2OmI`, launch version; click-to-load, poster `img/promo-poster.jpg` = the launch YouTube thumbnail `tabumap-app/store/promo/youtube-thumbnail.jpg`), screenshots, feature cards |
-| `privacy.html` | Privacy policy (he/ar/en, `?lang=he\|ar\|en` shows one), covering the web, Android and iOS: no sign-up, location used on the device only, external services listed (incl. the Street View link) |
+| `privacy.html` | Privacy policy (he/ar/en, `?lang=he\|ar\|en` shows one), covering the web, Android and iOS: no sign-up, location used on the device only, external services listed (incl. the Street View link); followed-parcel plan checks only when the user opens the follow list or taps "Check now" (from app 1.2.1, 7.12.2026) |
 | `terms.html` | Terms of use (he/ar/en): not professional advice, boundaries are illustrative, data accuracy, liability |
 | `licenses.html` | Third-party notices: MapLibre GL, PMTiles, mapbox-gl-rtl-text, Survey of Israel data, OpenFreeMap/OSM, Esri |
 | `img/` | App icon, RabieMan Labs logo, the same four screenshots in every language (`00-hero` – the satellite hero image from `tabumap-app/store/hero-<lang>.png`, then `02-plans`, `03-measure`, `04-pins`, each `-he` / `-ar` / `-en`), taken from the store screenshots (the "Store screenshots" workflow in tabumap-app, branches `store-shots`, `store-shots-en`, `store-shots-ar`, `store-shots-hero`); an Esri credit line sits under the screenshots in every language |
