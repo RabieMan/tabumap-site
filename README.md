@@ -8,7 +8,7 @@ Israel's open parcel layer. A private initiative by RabieMan Labs – not a gove
 
 The app code and data pipeline live in the private repo `RabieMan/tabumap-app`. This repo holds only what must be public.
 
-**Status:** TabuMap 1.3.0 (land-use layer) is public on Google Play (8.12.2026) and the App Store (9.12.2026), Israel only. The app site is https://tabumap.rabiemanlabs.com/, served until now from the bridge repo `RabieMan/tabumap-web`; this repo served the old address for app 1.1.x. **Domain move (night of 14–15.12.2026):** the custom domain moves to this repo, the old address then redirects to it, and `tabumap-web` stays untouched for a week as the rollback. From 14.12.2026 the share tags (`og:url`, `og:image`) of all four pages point to the app site. Store badges on the landing page are live, with per-language links (App Store `?l=he/ar/en`, Google Play `&hl=iw/ar/en`).
+**Status:** TabuMap 1.3.0 (land-use layer) is public on Google Play (8.12.2026) and the App Store (9.12.2026), Israel only. The app site https://tabumap.rabiemanlabs.com/ is served from this repo (custom domain since 14.12.2026, 23:37); the old address https://rabieman.github.io/tabumap-site/ redirects to it and keeps shared parcel links. From 6.12 to 14.12.2026 the domain was served from the bridge repo `RabieMan/tabumap-web`, kept for a week as the rollback. From 14.12.2026 the share tags (`og:url`, `og:image`) of all four pages point to the app site. Store badges on the landing page are live, with per-language links (App Store `?l=he/ar/en`, Google Play `&hl=iw/ar/en`).
 
 - Home: https://tabumap.rabiemanlabs.com/
 - Privacy policy: https://tabumap.rabiemanlabs.com/privacy.html
@@ -32,10 +32,11 @@ map and satellite, Street View button, Israeli Grid (ITM) coordinates, distance 
 
 ## Branches
 
-- **`main`** – the pages above. Edit here; every push is copied to `gh-pages` within a minute
+- **`main`** – the pages above. Edit here; every push is copied to the live site (`gh-pages`) within a minute
   (workflow "Publish landing page changes").
 - **`gh-pages`** – what Pages serves. Rebuilt by `tabumap-app` on demand and on the 3rd of every month:
   landing from `main` at the root, parcel data under `/app/data/` (read by the Android app), and at `/app/` a small page for shared parcel links.
+  It also holds `CNAME` (the custom domain) and `.well-known/` (App Links, Universal Links), from `tabumap-app/web/domain/`.
   Force-pushed as a single commit, so the repo does not grow. **Do not edit it by hand** – it is overwritten on every build.
 
 The app code is **not** published here: it ships only inside the Android app. A shared link such as `/app/#17157-41` opens the app when it is installed (Android App Links, verified by `https://rabieman.github.io/.well-known/assetlinks.json`); otherwise it shows the block/parcel, an "open in app" button and a link to the landing page.
