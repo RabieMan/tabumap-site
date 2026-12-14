@@ -8,12 +8,12 @@ Israel's open parcel layer. A private initiative by RabieMan Labs – not a gove
 
 The app code and data pipeline live in the private repo `RabieMan/tabumap-app`. This repo holds only what must be public.
 
-**Status:** TabuMap 1.3.0 (land-use layer) is public on Google Play from 8.12.2026; earlier: TabuMap 1.2.0 is public on the App Store and Google Play (Israel only, launched 4.12.2026; 1.2.0 moved the app to `tabumap.rabiemanlabs.com`, this repo serves 1.1.x until the bridge closes); both store badges on the landing page are live, with per-language links (App Store `?l=he/ar/en`, Google Play `&hl=iw/ar/en`)
+**Status:** TabuMap 1.3.0 (land-use layer) is public on Google Play (8.12.2026) and the App Store (9.12.2026), Israel only. The app site is https://tabumap.rabiemanlabs.com/, served until now from the bridge repo `RabieMan/tabumap-web`; this repo served the old address for app 1.1.x. **Domain move (night of 14–15.12.2026):** the custom domain moves to this repo, the old address then redirects to it, and `tabumap-web` stays untouched for a week as the rollback. From 14.12.2026 the share tags (`og:url`, `og:image`) of all four pages point to the app site. Store badges on the landing page are live, with per-language links (App Store `?l=he/ar/en`, Google Play `&hl=iw/ar/en`).
 
-- Home: https://rabieman.github.io/tabumap-site/
-- Privacy policy: https://rabieman.github.io/tabumap-site/privacy.html
-- Terms of use: https://rabieman.github.io/tabumap-site/terms.html
-- Third-party notices: https://rabieman.github.io/tabumap-site/licenses.html
+- Home: https://tabumap.rabiemanlabs.com/
+- Privacy policy: https://tabumap.rabiemanlabs.com/privacy.html
+- Terms of use: https://tabumap.rabiemanlabs.com/terms.html
+- Third-party notices: https://tabumap.rabiemanlabs.com/licenses.html
 - Studio home page: https://rabiemanlabs.com/ (TabuMap card, tagged "in development")
 
 ## Contents (`main`)
