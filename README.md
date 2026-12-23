@@ -27,6 +27,8 @@ The app code and data pipeline live in the private repo `RabieMan/tabumap-app`. 
 | `img/` | App icon, RabieMan Labs logo, the same five screenshots in every language (`05-landuse` from 1.3.0, a real-device screenshot letterboxed to 540×960; replaced 8.12.2026 with a neutral area, Musmus / road 65 – no sensitive place names in store or site screenshots) (`00-hero` – the satellite hero image from `tabumap-app/store/hero-<lang>.png`, then `02-plans`, `03-measure`, `04-pins`, each `-he` / `-ar` / `-en`), taken from the store screenshots (the "Store screenshots" workflow in tabumap-app, branches `store-shots`, `store-shots-en`, `store-shots-ar`, `store-shots-hero`); an Esri credit line sits under the screenshots in every language; the gallery is one row of five on desktop and a swipe row (scroll-snap) on phones, so no screenshot is left alone on a row |
 | `.github/workflows/publish-landing.yml` | Copies landing edits from `main` into `gh-pages` |
 
+The note under the features was reworded on 23.12.2026: no user tracking, and only the parcel's location is sent to the Planning Administration. It no longer says "no personal data collected", which contradicted App Privacy (precise location).
+
 Features listed on the landing page: GPS parcel lookup with nearby-parcel warning, block/parcel search, parcel card,
 map and satellite, Street View button, Israeli Grid (ITM) coordinates, distance and area measurement; marked "soon": zoning plans and a Tabu extract analyzer.
 
