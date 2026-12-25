@@ -32,6 +32,8 @@ The note under the features was reworded on 23.12.2026: no user tracking, and on
 Features listed on the landing page: GPS parcel lookup with nearby-parcel warning, block/parcel search, parcel card,
 map and satellite, Street View button, Israeli Grid (ITM) coordinates, distance and area measurement; marked "soon": zoning plans and a Tabu extract analyzer.
 
+`robots.txt` (26.12.2026) points search engines to the brand sitemap at https://rabiemanlabs.com/sitemap.xml, where this site is listed; the landing page carries a `canonical` link to its own address.
+
 ## Branches
 
 - **`main`** – the pages above. Edit here; every push is copied to the live site (`gh-pages`) within a minute
