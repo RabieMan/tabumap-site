@@ -50,3 +50,5 @@ The app code is **not** published here: it ships only inside the Android app. A 
 tabumap@rabiemanlabs.com
 
 - Language switcher (עברית · العربية · English) at the top, in the app's colour, like the studio home page: one language at a time, remembered with the same `rl_lang` key as rabieman.github.io; `?lang=he|ar|en` or `#ar` / `#en` open a language directly, and the footer's legal links carry the chosen language.
+
+- 30.12.2026 (Search Console): `licenses.html` מסומן `noindex` (נשאר נגיש ומקושר, לא מופיע בחיפוש); לכל דף `canonical` לכתובת שלו בלי `?lang=`, כך שגרסאות השפה נספרות כדף אחד.
