@@ -52,3 +52,4 @@ tabumap@rabiemanlabs.com
 - Language switcher (עברית · العربية · English) at the top, in the app's colour, like the studio home page: one language at a time, remembered with the same `rl_lang` key as rabieman.github.io; `?lang=he|ar|en` or `#ar` / `#en` open a language directly, and the footer's legal links carry the chosen language.
 
 - 30.12.2026 (Search Console): `licenses.html` מסומן `noindex` (נשאר נגיש ומקושר, לא מופיע בחיפוש); לכל דף `canonical` לכתובת שלו בלי `?lang=`, כך שגרסאות השפה נספרות כדף אחד.
+- 31.12.2026 (נגישות): בדיקה אוטומטית (axe, WCAG 2.1 AA) ותיקון הממצאים: עיגול ה-Play בכפתור הסרטון הוא קישוט בלבד (לא כפתור בתוך כפתור), וגלריית צילומי המסך נגישה במקלדת עם שם בכל שפה. המראה לא השתנה.
