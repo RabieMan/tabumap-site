@@ -1,0 +1,94 @@
+{
+ "built": "2027-01-02",
+ "data_date": "2026-12-31",
+ "source": "XPLAN (Planning Administration public map service)",
+ "counts": {
+  "landuse": 548903,
+  "overlay": 23043,
+  "plans": 38735
+ },
+ "regions": [
+  {
+   "id": "north",
+   "file": "tiles/north.pmtiles",
+   "records": 98681,
+   "mb": 10.3,
+   "bbox": [
+    34.84298,
+    32.68212,
+    35.89538,
+    33.33523
+   ]
+  },
+  {
+   "id": "haifa",
+   "file": "tiles/haifa.pmtiles",
+   "records": 154717,
+   "mb": 17.3,
+   "bbox": [
+    34.74222,
+    32.19787,
+    35.84179,
+    32.90315
+   ]
+  },
+  {
+   "id": "sharon",
+   "file": "tiles/sharon.pmtiles",
+   "records": 59237,
+   "mb": 6.8,
+   "bbox": [
+    34.58691,
+    32.036,
+    35.56881,
+    32.4783
+   ]
+  },
+  {
+   "id": "center",
+   "file": "tiles/center.pmtiles",
+   "records": 59826,
+   "mb": 7.9,
+   "bbox": [
+    34.62712,
+    31.8007,
+    35.03919,
+    32.24867
+   ]
+  },
+  {
+   "id": "jerusalem",
+   "file": "tiles/jerusalem.pmtiles",
+   "records": 81391,
+   "mb": 9.8,
+   "bbox": [
+    34.45234,
+    31.51773,
+    35.26657,
+    31.98817
+   ]
+  },
+  {
+   "id": "south",
+   "file": "tiles/south.pmtiles",
+   "records": 118094,
+   "mb": 14.3,
+   "bbox": [
+    34.26734,
+    29.4874,
+    35.47604,
+    31.76617
+   ]
+  }
+ ],
+ "attribution": "מינהל התכנון (XPLAN)",
+ "layers": {
+  "landuse": "one colour per place: c code, n name, p plan, s status, a approved (1/0)",
+  "overlay": "codes that are not opaque in the legend (limits, by another approved plan), drawn over the land use: c, n, p, s"
+ },
+ "plans": {
+  "file": "tiles/plans.pmtiles",
+  "mb": 30.0
+ },
+ "legend": "legend.json"
+}

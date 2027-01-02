@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rabieman.tabumap",
+      "sha256_cert_fingerprints": [
+        "33:FE:71:C2:4F:ED:B5:80:25:0B:D2:10:53:92:1F:B9:F8:BB:AC:82:B7:F0:56:B9:DA:88:A7:71:AC:BE:9E:08",
+        "E0:FA:FC:B5:7F:E8:4D:8C:49:53:A1:24:CD:8D:5D:BD:87:3F:00:7F:67:C2:DA:CF:8C:9B:12:89:C1:1B:55:BB",
+        "DF:A5:DA:72:40:A2:B3:8C:3C:61:0C:3A:01:AF:DE:20:D4:23:20:44:BE:AF:D6:A2:90:DC:92:2E:D5:87:48:1F",
+        "E9:25:30:1B:F5:24:29:80:16:4A:DF:A9:18:0B:A7:A9:38:C0:F3:1B:1E:F1:27:2C:F6:55:6F:42:83:D5:35:9D"
+      ]
+    }
+  }
+]
